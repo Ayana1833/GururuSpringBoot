@@ -71,7 +71,7 @@ public class VendorServiceImpl implements VendorService {
                 }
                 case "dinner" -> {
                     slotStart = LocalTime.of(17, 0);
-                    slotEnd = LocalTime.of(23, 59);
+                    slotEnd = LocalTime.of(23, 58);
                 }
                 default -> {
                     slotStart = null;
