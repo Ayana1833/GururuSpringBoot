@@ -58,7 +58,7 @@ public class VendorServiceImpl implements VendorService {
         if (timeSlot != null) {
             switch (timeSlot) {
                 case "breakfast" -> {
-                    slotStart = LocalTime.of(5, 0);
+                    slotStart = LocalTime.of(5, 1);
                     slotEnd = LocalTime.of(9, 59);
                 }
                 case "lunch" -> {
